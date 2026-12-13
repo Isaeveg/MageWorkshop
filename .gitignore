@@ -113,3 +113,7 @@ InitTestScene*.unity*
 .idea/
 .DS_Store
 Thumbs.db
+
+# Buildy na gogle
+*.apk
+*_DoNotShip/
